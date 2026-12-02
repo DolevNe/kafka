@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kafka Schema Registry זמין באמריקה</title>
+<!--[if mso]>
+<style>table,td,div,p,span,b{font-family:'Segoe UI',Arial,sans-serif !important;}</style>
+<![endif]-->
+</head>
+<body style="margin:0; padding:0; background-color:#eef2ef;" dir="rtl">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eef2ef" style="background-color:#eef2ef;">
+<tr><td align="center" style="padding:36px 12px;">
+
+<!-- Container -->
+<table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" style="width:640px; max-width:640px;" dir="rtl">
+
+<!-- Top meta row -->
+<tr><td style="padding:0 4px 14px 4px; font-family:'Segoe UI', Arial, sans-serif;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" dir="rtl">
+<tr>
+<td style="text-align:right; font-size:12px; color:#6b7a72;">צוות Castle · עדכון שירות</td>
+<td style="text-align:left; font-size:12px; color:#6b7a72;" dir="ltr">Kafka Platform</td>
+</tr>
+</table>
+</td></tr>
+
+<!-- HERO -->
+<tr><td bgcolor="#a7ebbc" style="background-color:#a7ebbc; border-radius:14px 14px 0 0; padding:48px 48px 44px 48px; text-align:right; font-family:'Segoe UI', Arial, sans-serif;" dir="rtl">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" align="right" dir="rtl">
+<tr><td bgcolor="#ffffff" style="background-color:#ffffff; border-radius:20px; padding:6px 14px; font-size:12px; font-weight:bold; color:#1d7a43;">חדש באמריקה</td></tr>
+</table>
+<div style="clear:both; height:22px; line-height:22px; font-size:0;">&nbsp;</div>
+<div style="font-size:34px; font-weight:bold; color:#0c2a1c; line-height:42px; text-align:right;" dir="ltr" align="right">Kafka Schema Registry</div>
+<div style="font-size:19px; color:#14532d; line-height:28px; margin-top:12px;">מעכשיו אפשר להגדיר <span dir="ltr">Schema</span> לכל <span dir="ltr">Topic</span></div>
+<div style="font-size:15px; color:#24493a; line-height:25px; margin-top:18px;">ה־<span dir="ltr">Schema</span> מגדירה את מבנה החומר ב־<span dir="ltr">Topic</span> ומשמשת חוזה מוסכם בין ה־<span dir="ltr">Producer</span> ל־<span dir="ltr">Consumer</span>. היא מוגדרת על ה־<span dir="ltr">Topic</span> עצמו, וכל שינוי בה טעון אישור של בעל ה־<span dir="ltr">Topic</span>.</div>
+</td></tr>
+
+<!-- Accent strip -->
+<tr><td bgcolor="#6fd893" height="4" style="background-color:#6fd893; height:4px; font-size:0; line-height:0;">&nbsp;</td></tr>
+
+<!-- WHITE BODY -->
+<tr><td bgcolor="#ffffff" style="background-color:#ffffff; padding:44px 48px 8px 48px; font-family:'Segoe UI', Arial, sans-serif;" dir="rtl">
+
+<!-- Section label -->
+<div style="font-size:12px; font-weight:bold; color:#2f9e5e; letter-spacing:1px; text-align:right;">איך זה עובד</div>
+<div style="font-size:22px; font-weight:bold; color:#13241d; line-height:30px; margin-top:6px; text-align:right;">ה־<span dir="ltr">Schema</span> צמודה ל־<span dir="ltr">Topic</span></div>
+
+<!-- Diagram card -->
+<div style="height:22px; line-height:22px; font-size:0;">&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f0faf3" style="background-color:#f0faf3; border-radius:12px;" dir="ltr">
+<tr><td style="padding:28px 22px 22px 22px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" dir="ltr">
+
+<!-- Schema -->
+<tr>
+<td width="29%">&nbsp;</td>
+<td width="42%" align="center">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td bgcolor="#ffffff" align="center" style="background-color:#ffffff; border:2px solid #6fd893; border-radius:10px; padding:14px 8px; font-family:'Segoe UI', Arial, sans-serif;">
+<div style="font-size:16px; font-weight:bold; color:#13241d;">Schema</div>
+<div style="font-size:12px; color:#2f9e5e; margin-top:4px; font-family:Consolas, 'Courier New', monospace;">v1 &#8594; v2 &#8594; v3</div>
+</td></tr>
+</table>
+</td>
+<td width="29%">&nbsp;</td>
+</tr>
+
+<!-- Pull arrows -->
+<tr>
+<td align="right" valign="bottom" style="padding:10px 10px 8px 0; font-family:'Segoe UI', Arial, sans-serif; font-size:12px; line-height:17px; color:#6b7a72;">
+<span style="font-size:22px; color:#6fd893;">&#8599;</span><br><span dir="rtl">מושך לפי <span dir="ltr">Schema ID</span> ובודק שינויים</span>
+</td>
+<td align="center" style="font-size:14px; line-height:14px; color:#6fd893; padding:4px 0;">&#9474;<br>&#9474;<br>&#9474;</td>
+<td align="left" valign="bottom" style="padding:10px 0 8px 10px; font-family:'Segoe UI', Arial, sans-serif; font-size:12px; line-height:17px; color:#6b7a72;">
+<span style="font-size:22px; color:#6fd893;">&#8598;</span><br><span dir="rtl">מושך לפי <span dir="ltr">Schema ID</span></span>
+</td>
+</tr>
+
+<!-- Flow -->
+<tr>
+<td valign="middle">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td bgcolor="#ffffff" align="center" style="background-color:#ffffff; border:1px solid #d6e0da; border-radius:10px; padding:16px 6px; font-family:'Segoe UI', Arial, sans-serif; font-size:15px; font-weight:bold; color:#13241d;">Producer</td></tr>
+</table>
+</td>
+<td valign="middle">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td width="17%" align="center" style="font-size:15px; color:#9fb3a8;">&#10132;</td>
+<td width="66%" bgcolor="#a7ebbc" align="center" style="background-color:#a7ebbc; border-radius:10px; padding:17px 6px; font-family:'Segoe UI', Arial, sans-serif; font-size:15px; font-weight:bold; color:#0c2a1c;">Topic</td>
+<td width="17%" align="center" style="font-size:15px; color:#9fb3a8;">&#10132;</td>
+</tr>
+</table>
+</td>
+<td valign="middle">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td bgcolor="#ffffff" align="center" style="background-color:#ffffff; border:1px solid #d6e0da; border-radius:10px; padding:16px 6px; font-family:'Segoe UI', Arial, sans-serif; font-size:15px; font-weight:bold; color:#13241d;">Consumer</td></tr>
+</table>
+</td>
+</tr>
+
+</table>
+</td></tr>
+</table>
+
+</td></tr>
+
+<!-- BENEFITS -->
+<tr><td bgcolor="#ffffff" style="background-color:#ffffff; padding:40px 48px 0 48px; font-family:'Segoe UI', Arial, sans-serif;" dir="rtl">
+<div style="font-size:12px; font-weight:bold; color:#2f9e5e; letter-spacing:1px; text-align:right;">מה זה נותן</div>
+<div style="font-size:22px; font-weight:bold; color:#13241d; line-height:30px; margin-top:6px; text-align:right;">שליטה, יציבות ומהירות</div>
+</td></tr>
+
+<tr><td bgcolor="#ffffff" style="background-color:#ffffff; padding:22px 48px 0 48px; font-family:'Segoe UI', Arial, sans-serif;" dir="rtl">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" dir="rtl">
+
+<tr>
+<!-- Card 1 -->
+<td width="48%" valign="top" bgcolor="#f0faf3" style="background-color:#f0faf3; border-radius:12px; border-top:3px solid #6fd893; padding:22px 20px; text-align:right;" dir="rtl">
+<div style="font-size:12px; font-weight:bold; color:#2f9e5e; font-family:Consolas, 'Courier New', monospace;" dir="ltr" align="right">01</div>
+<div style="font-size:16px; font-weight:bold; color:#13241d; margin-top:8px;">בעל ה־<span dir="ltr">Topic</span> מחליט</div>
+<div style="font-size:14px; line-height:22px; color:#56665e; margin-top:8px;">כל שינוי ב־<span dir="ltr">Schema</span> מחייב את אישורו. אף <span dir="ltr">Producer</span> לא יכול לשנות את מבנה החומר על דעת עצמו.</div>
+</td>
+<td width="4%">&nbsp;</td>
+<!-- Card 2 -->
+<td width="48%" valign="top" bgcolor="#f0faf3" style="background-color:#f0faf3; border-radius:12px; border-top:3px solid #6fd893; padding:22px 20px; text-align:right;" dir="rtl">
+<div style="font-size:12px; font-weight:bold; color:#2f9e5e; font-family:Consolas, 'Courier New', monospace;" dir="ltr" align="right">02</div>
+<div style="font-size:16px; font-weight:bold; color:#13241d; margin-top:8px;">ניהול גרסאות</div>
+<div style="font-size:14px; line-height:22px; color:#56665e; margin-top:8px;">לכל <span dir="ltr">Schema</span> נשמרת היסטוריית גרסאות מלאה, וכל הודעה משויכת לגרסה שבה נכתבה. כללי <span dir="ltr">Compatibility</span> מאפשרים ל־<span dir="ltr">Consumers</span> בגרסאות שונות לעבוד במקביל.</div>
+</td>
+</tr>
+
+<tr><td colspan="3" height="16" style="height:16px; font-size:0; line-height:0;">&nbsp;</td></tr>
+
+<tr>
+<!-- Card 3 -->
+<td width="48%" valign="top" bgcolor="#f0faf3" style="background-color:#f0faf3; border-radius:12px; border-top:3px solid #6fd893; padding:22px 20px; text-align:right;" dir="rtl">
+<div style="font-size:12px; font-weight:bold; color:#2f9e5e; font-family:Consolas, 'Courier New', monospace;" dir="ltr" align="right">03</div>
+<div style="font-size:16px; font-weight:bold; color:#13241d; margin-top:8px;"><span dir="ltr">Validation</span> לפני הזרמה</div>
+<div style="font-size:14px; line-height:22px; color:#56665e; margin-top:8px;">היום, כשמבנה החומר משתנה בלי תיאום, החומר פשוט נאבד, ורואים את זה רק במדדי ההרמטיות. <span dir="ltr">Validation</span> של ה־<span dir="ltr">Schema</span> מונעת את זה מראש: שינוי שאינו תואם נחסם עוד לפני שהחומר מוזרם.</div>
+</td>
+<td width="4%">&nbsp;</td>
+<!-- Card 4 -->
+<td width="48%" valign="top" bgcolor="#f0faf3" style="background-color:#f0faf3; border-radius:12px; border-top:3px solid #6fd893; padding:22px 20px; text-align:right;" dir="rtl">
+<div style="font-size:12px; font-weight:bold; color:#2f9e5e; font-family:Consolas, 'Courier New', monospace;" dir="ltr" align="right">04</div>
+<div style="font-size:16px; font-weight:bold; color:#13241d; margin-top:8px;">קליטה מהירה של סוג חומר חדש</div>
+<div style="font-size:14px; line-height:22px; color:#56665e; margin-top:8px;">ה־<span dir="ltr">Schema</span> נרשמת פעם אחת, וכל <span dir="ltr">Consumer</span> חדש מקבל ממנה את ההגדרה העדכנית, בלי תיאומים ידניים ומסמכי ממשק בין צוותים.</div>
+</td>
+</tr>
+
+</table>
+</td></tr>
+
+<!-- Card 5: size, full width with bars -->
+<tr><td bgcolor="#ffffff" style="background-color:#ffffff; padding:16px 48px 0 48px; font-family:'Segoe UI', Arial, sans-serif;" dir="rtl">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f0faf3" style="background-color:#f0faf3; border-radius:12px; border-top:3px solid #6fd893;" dir="rtl">
+<tr><td style="padding:22px 20px 20px 20px; text-align:right;" dir="rtl">
+<div style="font-size:12px; font-weight:bold; color:#2f9e5e; font-family:Consolas, 'Courier New', monospace;" dir="ltr" align="right">05</div>
+<div style="font-size:16px; font-weight:bold; color:#13241d; margin-top:8px;">חיסכון בנפח</div>
+<div style="font-size:14px; line-height:22px; color:#56665e; margin-top:8px;">בפורמטים בינאריים (<span dir="ltr">Avro, Protobuf</span>) נשלחים רק הערכים, בלי שמות השדות, וה־<span dir="ltr">Schema</span> מיוצגת בהודעה במזהה של 5 בתים בלבד.</div>
+
+<!-- Bars -->
+<div style="height:18px; line-height:18px; font-size:0;">&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" dir="ltr">
+<tr><td colspan="2" style="padding:6px 0 10px 0; font-size:12px; font-weight:bold; color:#1d7a43; text-align:right;" dir="rtl">ללא דחיסה</td></tr>
+<tr>
+<td width="50%" align="left" style="font-size:13px; font-weight:normal; color:#56665e; padding-bottom:5px; text-align:left;" dir="ltr">JSON</td>
+<td align="right" style="font-size:13px; font-weight:normal; color:#56665e; padding-bottom:5px;">182 bytes</td>
+</tr>
+<tr><td colspan="2" style="padding-bottom:12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td width="100%" height="10" bgcolor="#c9d6cf" style="background-color:#c9d6cf; height:10px; border-radius:5px; font-size:0; line-height:0;">&nbsp;</td>
+</tr></table></td></tr>
+<tr>
+<td width="50%" align="left" style="font-size:13px; font-weight:bold; color:#13241d; padding-bottom:5px; text-align:left;" dir="ltr">Avro + Schema ID</td>
+<td align="right" style="font-size:13px; font-weight:bold; color:#1d7a43; padding-bottom:5px;">54 bytes &#183; 70% less</td>
+</tr>
+<tr><td colspan="2" style="padding-bottom:12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td width="30%" height="10" bgcolor="#6fd893" style="background-color:#6fd893; height:10px; border-radius:5px; font-size:0; line-height:0;">&nbsp;</td><td width="70%" style="font-size:0; line-height:0;">&nbsp;</td>
+</tr></table></td></tr>
+<tr><td colspan="2" style="padding:6px 0 10px 0; font-size:12px; font-weight:bold; color:#1d7a43; text-align:right;" dir="rtl">עם דחיסת <span dir="ltr">zstd</span></td></tr>
+<tr>
+<td width="50%" align="left" style="font-size:13px; font-weight:normal; color:#56665e; padding-bottom:5px; text-align:left;" dir="ltr">JSON</td>
+<td align="right" style="font-size:13px; font-weight:normal; color:#56665e; padding-bottom:5px;">39 bytes</td>
+</tr>
+<tr><td colspan="2" style="padding-bottom:12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td width="100%" height="10" bgcolor="#c9d6cf" style="background-color:#c9d6cf; height:10px; border-radius:5px; font-size:0; line-height:0;">&nbsp;</td>
+</tr></table></td></tr>
+<tr>
+<td width="50%" align="left" style="font-size:13px; font-weight:bold; color:#13241d; padding-bottom:5px; text-align:left;" dir="ltr">Avro + Schema ID</td>
+<td align="right" style="font-size:13px; font-weight:bold; color:#1d7a43; padding-bottom:5px;">32 bytes &#183; 19% less</td>
+</tr>
+<tr><td colspan="2" style="padding-bottom:12px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td width="81%" height="10" bgcolor="#6fd893" style="background-color:#6fd893; height:10px; border-radius:5px; font-size:0; line-height:0;">&nbsp;</td><td width="19%" style="font-size:0; line-height:0;">&nbsp;</td>
+</tr></table></td></tr>
+</table>
+
+<div style="font-size:12px; line-height:19px; color:#8a9a92; margin-top:6px;">גודל ממוצע להודעה, מדידה על 1,000 הודעות לדוגמה בנות 8 שדות. כשדחיסה פעילה, שמות השדות החוזרים נדחסים ממילא, ולכן הפער קטן יותר. ב־<span dir="ltr">JSON Schema</span> ההודעות נשארות בפורמט <span dir="ltr">JSON</span>, ולכן אין בו חיסכון בנפח.</div>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- WHO IT'S FOR -->
+<tr><td bgcolor="#ffffff" style="background-color:#ffffff; padding:44px 48px 0 48px; font-family:'Segoe UI', Arial, sans-serif;" dir="rtl">
+<div style="font-size:12px; font-weight:bold; color:#2f9e5e; letter-spacing:1px; text-align:right;">למי זה מתאים</div>
+<div style="font-size:22px; font-weight:bold; color:#13241d; line-height:30px; margin-top:6px; text-align:right;">כדאי לשקול אם יש לכם</div>
+
+<div style="height:18px; line-height:18px; font-size:0;">&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"  dir="rtl">
+<tr><td style="padding:12px 0; border-bottom:1px solid #e6ece8; font-size:15px; color:#2a3b33; text-align:right;" dir="rtl"><span style="color:#6fd893; font-weight:bold;">&#10003;</span>&nbsp;&nbsp;<span dir="ltr">Topic</span> שכמה צוותים צורכים ממנו</td></tr>
+<tr><td style="padding:12px 0; border-bottom:1px solid #e6ece8; font-size:15px; color:#2a3b33; text-align:right;" dir="rtl"><span style="color:#6fd893; font-weight:bold;">&#10003;</span>&nbsp;&nbsp;קליטה של סוג חומר חדש</td></tr>
+<tr><td style="padding:12px 0; border-bottom:1px solid #e6ece8; font-size:15px; color:#2a3b33; text-align:right;" dir="rtl"><span style="color:#6fd893; font-weight:bold;">&#10003;</span>&nbsp;&nbsp;חומר שהמבנה שלו צפוי להשתנות לאורך זמן</td></tr>
+<tr><td style="padding:12px 0; font-size:15px; color:#2a3b33; text-align:right;" dir="rtl"><span style="color:#6fd893; font-weight:bold;">&#10003;</span>&nbsp;&nbsp;<span dir="ltr">Topics</span> בנפח גבוה</td></tr>
+</table>
+<div style="font-size:13px; line-height:21px; color:#8a9a92; margin-top:12px; text-align:right;">השימוש אינו חובה, ו־<span dir="ltr">Topics</span> קיימים ממשיכים לעבוד כרגיל.</div>
+</td></tr>
+
+<!-- GET STARTED -->
+<tr><td bgcolor="#ffffff" style="background-color:#ffffff; padding:40px 48px 44px 48px; font-family:'Segoe UI', Arial, sans-serif;" dir="rtl">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#e4f8eb" style="background-color:#e4f8eb; border-radius:12px; border:1px solid #c3ecd0;" dir="rtl">
+<tr><td style="padding:28px 28px; text-align:right;" dir="rtl">
+<div style="font-size:18px; font-weight:bold; color:#0c2a1c;">איך מתחילים</div>
+<div style="font-size:14px; line-height:23px; color:#24493a; margin-top:10px;">[להשלים: איפה באמריקה מגדירים <span dir="ltr">Schema</span> ל־<span dir="ltr">Topic</span> ומאשרים שינויים, וקישור לתיעוד]</div>
+<div style="height:18px; line-height:18px; font-size:0;">&nbsp;</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"  dir="rtl">
+<tr>
+<td style="padding:8px 0; border-top:1px solid #c3ecd0; font-size:13px; color:#4a6b5a; text-align:right;">פורמטים נתמכים</td>
+<td style="padding:8px 0; border-top:1px solid #c3ecd0; font-size:13px; color:#1d7a43; text-align:left; font-family:Consolas, 'Courier New', monospace;" dir="ltr">Avro · Protobuf · JSON Schema</td>
+</tr>
+<tr>
+<td style="padding:8px 0; border-top:1px solid #c3ecd0; font-size:13px; color:#4a6b5a; text-align:right;">ספריית <span dir="ltr">Client</span> מומלצת</td>
+<td style="padding:8px 0; border-top:1px solid #c3ecd0; font-size:13px; color:#1d7a43; text-align:left; font-family:Consolas, 'Courier New', monospace;" dir="ltr">confluent-kafka</td>
+</tr>
+</table>
+</td></tr>
+</table>
+</td></tr>
+
+<!-- SIGN-OFF -->
+<tr><td bgcolor="#ffffff" style="background-color:#ffffff; border-radius:0 0 14px 14px; padding:0 48px 44px 48px; text-align:right; font-family:'Segoe UI', Arial, sans-serif; font-size:15px; line-height:25px; color:#2a3b33;" dir="rtl">
+<p style="margin:0 0 18px 0;">לשאלות ולליווי בהטמעה, אנחנו זמינים: [להשלים: ערוץ פנייה]</p>
+<p style="margin:0;">תודה,<br><b style="color:#13241d;">צוות Castle</b></p>
+</td></tr>
+
+</table>
+
+</td></tr>
+</table>
+</body>
+</html>
